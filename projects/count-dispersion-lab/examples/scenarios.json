@@ -1,0 +1,6 @@
+[
+  {"name":"Poisson mean 4","model":"poisson","mean":4,"maximum":40},
+  {"name":"NB size 8","model":"negative_binomial","mean":4,"size":8,"maximum":40},
+  {"name":"NB size 2","model":"negative_binomial","mean":4,"size":2,"maximum":40},
+  {"name":"NB size 0.5","model":"negative_binomial","mean":4,"size":0.5,"maximum":40}
+]
